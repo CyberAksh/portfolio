@@ -15,8 +15,8 @@ export const PROFILE = {
   location: 'Sector 26, Panchkula, Haryana',
   aboutLocation: 'Panchkula, Haryana, India',
   socials: {
-    // TODO: Replace '#' with your actual GitHub and LinkedIn profile URLs
-    github: '#',
+    github: 'https://github.com/CyberAksh',
+    // TODO: Replace '#' with your LinkedIn profile URL
     linkedin: '#',
   },
 };
@@ -109,8 +109,8 @@ export const PROJECTS = [
     techStack: ['Python', 'Data Visualization', 'NASA Open Data'],
     description:
       'An interactive dashboard that presents information about exoplanets and Earth-like (Earth 2.0) candidates, built using official datasets collected from the NASA website.',
-    // TODO: Replace '#' with your actual repository and live demo URLs
-    githubUrl: '#',
+    // TODO: Replace '#' with your live demo URL if deployed
+    githubUrl: 'https://github.com/CyberAksh/exoplanet-dashboard',
     liveUrl: '#',
     highlight: 'NASA Open Data Integration',
   },

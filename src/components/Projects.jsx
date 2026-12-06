@@ -96,7 +96,11 @@ export default function Projects() {
                   target={project.githubUrl === '#' ? undefined : '_blank'}
                   rel={project.githubUrl === '#' ? undefined : 'noopener noreferrer'}
                   onClick={(e) => handleLinkClick(e, project.githubUrl, project.title, 'GitHub Code')}
-                  title="Placeholder URL (#) — replace with your GitHub repository link"
+                  title={
+                    project.githubUrl === '#'
+                      ? 'Placeholder URL (#) — replace with your GitHub repository link'
+                      : `Open ${project.title} on GitHub`
+                  }
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-900 dark:bg-white/10 text-white hover:bg-slate-800 dark:hover:bg-white/15 border border-transparent dark:border-white/10 transition-colors"
                 >
                   <Github className="w-4 h-4" />
@@ -108,16 +112,24 @@ export default function Projects() {
                   target={project.liveUrl === '#' ? undefined : '_blank'}
                   rel={project.liveUrl === '#' ? undefined : 'noopener noreferrer'}
                   onClick={(e) => handleLinkClick(e, project.liveUrl, project.title, 'Live Demo')}
-                  title="Placeholder URL (#) — replace with your Live Demo link"
+                  title={
+                    project.liveUrl === '#'
+                      ? 'Placeholder URL (#) — replace with your Live Demo link'
+                      : `Open ${project.title} Live Demo`
+                  }
                   className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-sky-500/10 text-sky-700 dark:text-[#38BDF8] border border-sky-500/25 hover:bg-sky-500/20 transition-colors"
                 >
                   <ExternalLink className="w-4 h-4" />
                   <span>Live Demo</span>
                 </a>
 
-                <span className="ml-auto font-mono text-[11px] text-slate-400 dark:text-slate-500">
-                  URL: placeholder
-                </span>
+                {(project.githubUrl === '#' || project.liveUrl === '#') && (
+                  <span className="ml-auto font-mono text-[11px] text-slate-400 dark:text-slate-500">
+                    {project.githubUrl === '#' && project.liveUrl === '#'
+                      ? 'URLs: placeholder'
+                      : 'Demo: placeholder'}
+                  </span>
+                )}
               </div>
             </motion.article>
           ))}
