@@ -7,8 +7,8 @@ export const PROFILE = {
     'B.Tech Computer Engineering Student | Software Development & Cyber Security Enthusiast',
   shortBio:
     'Dedicated Computer Engineering student passionate about Software Development, Cyber Security, and Problem Solving. Experienced in Python, C, C++, and Data Structures & Algorithms, focused on building real-world technical solutions.',
-  photoUrl: '/profile.jpg',
-  resumeUrl: '/resume.pdf',
+  photoUrl: `${import.meta.env.BASE_URL}profile.jpg`,
+  resumeUrl: `${import.meta.env.BASE_URL}resume.pdf`,
   email: 'akash19331203@gmail.com',
   phone: '+91 8168525319',
   phoneHref: 'tel:+918168525319',
