@@ -158,7 +158,7 @@ export default function Hero() {
                     src={PROFILE.photoUrl}
                     alt="Portrait of Akash Kumar"
                     onError={() => setImgError(true)}
-                    className="w-full h-full object-cover object-center"
+                    className="w-full h-full object-cover object-[50%_15%]"
                   />
                 ) : (
                   <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-[#0B1120] via-[#111827] to-[#1e1b4b] text-center p-6">
